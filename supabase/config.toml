@@ -1,0 +1,4 @@
+project_id = "qktuxugjzyenujxisips"
+
+[functions.story-engine]
+verify_jwt = false
